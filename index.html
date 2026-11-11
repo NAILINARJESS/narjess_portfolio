@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Narjess Naili – Ingénieure Data &amp; IA</title>
+<meta name="description" content="Portfolio de Narjess Naili : assistant RAG, MLOps de bout en bout, vision par ordinateur, NLP et data engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🧪%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<strong>Narjess Naili</strong>
+<a href="#projets" data-en="Projects">Projets</a><a href="#competences" data-en="Skills">Compétences</a><a href="#parcours" data-en="Background">Parcours</a><a href="#contact">Contact</a>
+<button class="theme" id="lang" type="button" aria-label="Switch to English">EN</button>
+<button class="theme" id="theme" type="button" aria-label="Changer de thème" data-en="Theme">Thème</button>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+<div>
+<h1>Narjess Naili</h1>
+<p class="lead" data-en="Data &amp; AI Engineer. I build AI systems end to end, from raw data to a containerised API.">Ingénieure Data &amp; IA. Je construis des systèmes d’IA de bout en bout, des données brutes jusqu’à l’API conteneurisée.</p>
+<div class="links">
+<a class="btn main" href="#projets" data-en="See my projects">Voir mes projets</a>
+<a class="btn" href="https://github.com/NAILINARJESS">GitHub</a>
+<a class="btn" href="https://linkedin.com/in/narjess-naili-3ba214337">LinkedIn</a>
+<a class="btn" href="mailto:narjessneili@gmail.com" data-en="Get in touch">Écrire</a>
+</div>
+</div>
+<img src="assets/img/portrait.jpg" alt="Portrait de Narjess Naili" width="140" height="184">
+</div>
+
+<p class="figs" data-en="<b>689</b> programmes indexed · <b>0.39 s</b> latency versus 22.8 s · <b>98.03 %</b> accuracy fine-tuning BERT · <b>15–20</b> frames per second in real time"><b>689</b> filières indexées · <b>0,39 s</b> de latence contre 22,8 s · <b>98,03 %</b> d’accuracy en fine-tuning de BERT · <b>15–20</b> images par seconde en temps réel</p>
+
+<section id="projets">
+<h2 data-en="Projects">Projets</h2>
+<p class="sub" data-en="Each project shows its processing chain, from data to production. Filter by topic.">Chaque projet montre sa chaîne de traitement, de la donnée à la mise en production. Filtrez par thème.</p>
+<div class="filters" role="group" aria-label="Filtrer les projets">
+<button type="button" data-f="all" aria-pressed="true" data-en="All">Tous</button>
+<button type="button" data-f="llm" aria-pressed="false">LLM / RAG</button>
+<button type="button" data-f="mlops" aria-pressed="false">MLOps</button>
+<button type="button" data-f="vision" aria-pressed="false">Vision</button>
+<button type="button" data-f="nlp" aria-pressed="false">NLP</button>
+<button type="button" data-f="data" aria-pressed="false">Data</button>
+</div>
+
+<article class="proj feat" data-t="llm mlops data">
+<h3 data-en="University orientation RAG assistant">Assistant RAG d’orientation universitaire</h3>
+<p class="ctx" data-en="Final year project, ScaleX Innovation, Sfax (February – July 2026)">Projet de fin d’études, ScaleX Innovation, Sfax (février – juillet 2026)</p>
+<figure class="demo">
+<video id="demo" controls preload="none" playsinline poster="assets/img/demo-pfe-poster.jpg" src="assets/video/demo-pfe-assistant-rag.mp4">Votre navigateur ne peut pas lire cette vidéo.</video>
+<figcaption data-en="8-minute demo of the assistant (no audio). Jump to:">Démonstration de l’assistant en 8 minutes (vidéo sans son). Aller à :</figcaption>
+<div class="chap" role="group" aria-label="Chapitres de la vidéo">
+<button type="button" data-t="0" data-en="Natural-language questions">Questions en langage naturel</button>
+<button type="button" data-t="115" data-en="Score calculation">Calcul du score</button>
+<button type="button" data-t="262" data-en="Prep cycles and admission rules">Cycles prépa et conditions d’accès</button>
+<button type="button" data-t="380" data-en="Personalised recommendations">Recommandations personnalisées</button>
+<button type="button" data-t="450" data-en="Career outcomes of a programme">Débouchés d’une filière</button>
+</div>
+</figure>
+<figure class="arch">
+<svg viewBox="0 0 880 340" role="img" aria-label="Architecture de l’assistant : parcours RAG, calculs déterministes et recommandation">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z"/></marker></defs>
+<text class="l" x="0" y="13" data-en="Open questions: RAG path">Questions ouvertes : parcours RAG</text>
+<rect class="n" x="0" y="22" width="128" height="54" rx="8"/><text x="64.0" y="44" text-anchor="middle">Question</text><text class="s" x="64.0" y="62" text-anchor="middle" data-en="chat, SSE streaming">chat, streaming SSE</text>
+<rect class="n" x="150" y="22" width="128" height="54" rx="8"/><text x="214.0" y="44" text-anchor="middle" data-en="Analysis">Analyse</text><text class="s" x="214.0" y="62" text-anchor="middle" data-en="intent, session">intention, session</text>
+<path class="w" d="M128 49 L148 49" marker-end="url(#ah)"/>
+<rect class="k" x="300" y="22" width="128" height="54" rx="8"/><text x="364.0" y="44" text-anchor="middle">ChromaDB</text><text class="s" x="364.0" y="62" text-anchor="middle" data-en="e5 retrieval">recherche e5</text>
+<path class="w" d="M278 49 L298 49" marker-end="url(#ah)"/>
+<rect class="n" x="450" y="22" width="128" height="54" rx="8"/><text x="514.0" y="44" text-anchor="middle">Prompt</text><text class="s" x="514.0" y="62" text-anchor="middle" data-en="rules, guardrail">règles, garde-fou</text>
+<path class="w" d="M428 49 L448 49" marker-end="url(#ah)"/>
+<rect class="k" x="600" y="22" width="128" height="54" rx="8"/><text x="664.0" y="44" text-anchor="middle">Mistral 7B</text><text class="s" x="664.0" y="62" text-anchor="middle">via Ollama</text>
+<path class="w" d="M578 49 L598 49" marker-end="url(#ah)"/>
+<rect class="n" x="750" y="22" width="128" height="54" rx="8"/><text x="814.0" y="44" text-anchor="middle" data-en="Answer">Réponse</text><text class="s" x="814.0" y="62" text-anchor="middle" data-en="grounded in context">citée sur le contexte</text>
+<path class="w" d="M728 49 L748 49" marker-end="url(#ah)"/>
+<rect class="n" x="300" y="112" width="128" height="54" rx="8"/><text x="364.0" y="134" text-anchor="middle" data-en="689 programmes">689 filières</text><text class="s" x="364.0" y="152" text-anchor="middle" data-en="scraping, Arabic PDFs">scraping, PDF arabes</text>
+<path class="w" d="M364 112 L364 78" marker-end="url(#ah)"/>
+<text class="l" x="0" y="212" data-en="Exact calculations">Calculs exacts</text>
+<path class="w" d="M214 76 L214 190" marker-end="url(#ah)"/>
+<rect class="n" x="150" y="190" width="128" height="54" rx="8"/><text x="214.0" y="212" text-anchor="middle" data-en="Scores and formulas">Score et formules</text><text class="s" x="214.0" y="230" text-anchor="middle" data-en="no LLM">sans LLM</text>
+<path class="w" d="M278 217 L748 217" marker-end="url(#ah)"/>
+<rect class="n" x="750" y="190" width="128" height="54" rx="8"/><text x="814.0" y="212" text-anchor="middle" data-en="Answer">Réponse</text><text class="s" x="814.0" y="230" text-anchor="middle" data-en="0.39 s on average">0,39 s en moyenne</text>
+<text class="l" x="0" y="268" data-en="Recommendation">Recommandation</text>
+<rect class="n" x="0" y="276" width="128" height="54" rx="8"/><text x="64.0" y="298" text-anchor="middle" data-en="Profile">Profil</text><text class="s" x="64.0" y="316" text-anchor="middle" data-en="bac, interests, region">bac, intérêts, région</text>
+<rect class="n" x="150" y="276" width="128" height="54" rx="8"/><text x="214.0" y="298" text-anchor="middle" data-en="Eligibility">Éligibilité</text><text class="s" x="214.0" y="316" text-anchor="middle" data-en="admission rules">règles d’accès</text>
+<path class="w" d="M128 303 L148 303" marker-end="url(#ah)"/>
+<rect class="k" x="300" y="276" width="128" height="54" rx="8"/><text x="364.0" y="298" text-anchor="middle" data-en="Hybrid score">Score hybride</text><text class="s" x="364.0" y="316" text-anchor="middle" data-en="weighted">pondéré</text>
+<path class="w" d="M278 303 L298 303" marker-end="url(#ah)"/>
+<rect class="n" x="450" y="276" width="128" height="54" rx="8"/><text x="514.0" y="298" text-anchor="middle">Shapley</text><text class="s" x="514.0" y="316" text-anchor="middle" data-en="explanation">explication</text>
+<path class="w" d="M428 303 L448 303" marker-end="url(#ah)"/>
+<rect class="n" x="600" y="276" width="128" height="54" rx="8"/><text x="664.0" y="298" text-anchor="middle" data-en="Top programmes">Top filières</text><text class="s" x="664.0" y="316" text-anchor="middle" data-en="ranked">classées</text>
+<path class="w" d="M578 303 L598 303" marker-end="url(#ah)"/>
+</svg>
+<figcaption data-en="Simplified architecture: routing avoids calling the LLM when the answer can be computed exactly.">Architecture simplifiée : le routage évite d’appeler le LLM quand la réponse se calcule exactement.</figcaption>
+</figure>
+<ol class="flow"><li data-en="Scraping and Arabic PDFs">Scraping et PDF arabes</li><li data-en="Source matching">Appariement des sources</li><li>ChromaDB</li><li>Mistral 7B (Ollama)</li><li>API FastAPI</li><li>Docker Compose</li></ol>
+<ul>
+<li data-en="Knowledge base of <strong>689 programmes</strong> built through scraping (Selenium) and Arabic PDF extraction, with <strong>96.4 %</strong> automatic matching.">Base de connaissances de <strong data-en="689 programmes">689 filières</strong> construite par scraping (Selenium) et extraction de PDF arabes, avec <strong>96,4 %</strong> d’appariement automatique.</li>
+<li data-en="Evaluation protocol on <strong>25 questions</strong> (context precision 0.93, answer relevance 0.94) with error analysis.">Protocole d’évaluation sur <strong>25 questions</strong> (context precision 0,93, answer relevance 0,94) avec analyse des erreurs.</li>
+<li data-en="Deterministic module that bypasses the LLM for calculations: <strong>0.39 s</strong> average latency versus 22.8 s.">Module déterministe qui contourne le LLM pour les calculs : <strong>0,39 s</strong> de latence moyenne contre 22,8 s.</li>
+<li data-en="Hybrid recommendation engine (eligibility filtering, weighted scoring, Shapley values): 100 % coverage on 200 synthetic profiles.">Moteur de recommandation hybride (filtrage d’éligibilité, score pondéré, valeurs de Shapley) : couverture de 100 % sur 200 profils synthétiques.</li>
+</ul>
+<p class="lim" data-en="<b>Limitations:</b> evaluated on 25 questions and 200 synthetic profiles; recommendation diversity remains below the target."><b>Limites :</b> évaluation sur 25 questions et 200 profils synthétiques ; la diversité des recommandations reste sous l’objectif fixé.</p>
+<div class="chips"><span>Python</span><span>ChromaDB</span><span>Ollama</span><span>FastAPI</span><span>Docker</span><span>MLflow</span></div>
+</article>
+
+<article class="proj" data-t="mlops data">
+<h3 data-en="Bot detection, end-to-end MLOps">Détection de bots, MLOps de bout en bout</h3>
+<p class="ctx" data-en="From simulated traffic to Kubernetes deployment">Du trafic simulé jusqu’au déploiement sur Kubernetes</p>
+<ol class="flow"><li>K6</li><li>Flask</li><li>Kafka</li><li>Features</li><li>MLflow</li><li>FastAPI</li><li>Docker</li><li>Jenkins</li><li>Kubernetes</li></ol>
+<ul>
+<li data-en="Streaming pipeline generating human and bot sessions, with temporal, session and IP features.">Pipeline de streaming qui génère des sessions humaines et bots, avec des features temporelles, de session et d’IP.</li>
+<li data-en="Three models compared with cross-validation, automatic selection on ROC-AUC.">Trois modèles comparés en validation croisée, sélection automatique sur ROC-AUC.</li>
+<li data-en="MLflow: hash-based data versioning, model registry, automatic promotion to Staging when ROC-AUC ≥ 0.98.">MLflow : versioning des données par hash, registre de modèles, promotion automatique en Staging si ROC-AUC ≥ 0,98.</li>
+<li data-en="FastAPI service tested with pytest, delivered through a Jenkins, DockerHub and Kubernetes pipeline.">API FastAPI testée avec pytest, livrée par une chaîne Jenkins, DockerHub et Kubernetes.</li>
+</ul>
+<p class="lim" data-en="<b>Limitations:</b> traffic is simulated from rules; scores do not predict behaviour on real traffic."><b>Limites :</b> le trafic est simulé par des règles ; les scores ne préjugent pas du comportement sur du trafic réel.</p>
+<div class="chips"><span>Kafka</span><span>MLflow</span><span>scikit-learn</span><span>FastAPI</span><span>Jenkins</span><span>Kubernetes</span><a href="https://github.com/NAILINARJESS/bot-detection-mlops" data-en="Code on GitHub">Code sur GitHub</a></div>
+</article>
+
+<article class="proj" data-t="vision data">
+<h3 data-en="EmotionScan: real-time facial emotions">EmotionScan : émotions faciales en temps réel</h3>
+<p class="ctx" data-en="Two-month internship, VisShop AI (summer 2025)">Stage de deux mois, VisShop AI (été 2025)</p>
+<figure class="demo">
+<video controls preload="metadata" playsinline src="assets/video/emotionscan-demo.mp4">Votre navigateur ne peut pas lire cette vidéo.</video>
+<figcaption data-en="EmotionScan demo">Démonstration d’EmotionScan</figcaption>
+<!-- Chapitres (facultatif) : dé-commenter, puis régler data-t (en secondes) pour chaque moment.
+<div class="chap" role="group" aria-label="Chapitres de la vidéo">
+<button type="button" data-t="0" data-en="Live detection">Détection en direct</button>
+<button type="button" data-t="60" data-en="Dashboard">Dashboard</button>
+</div>
+-->
+</figure>
+<ol class="flow"><li>Webcam (OpenCV)</li><li data-en="Face detection">Détection de visages</li><li data-en="Keras CNN, 7 emotions">CNN Keras, 7 émotions</li><li data-en="Per-zone log">Journal par zone</li><li data-en="Reports and Streamlit">Rapports et Streamlit</li><li data-en="Flask application">Application Flask</li></ol>
+<ul>
+<li data-en="CNN trained on FER2013 (<strong>35,000+ images</strong>) with data augmentation, class weighting and callbacks.">CNN entraîné sur FER2013 (<strong>35 000+ images</strong>) avec data augmentation, pondération des classes et callbacks.</li>
+<li data-en="Real-time application at <strong>15–20 frames per second</strong> with under 100 ms latency per frame.">Application temps réel à <strong>15–20 images par seconde</strong> et moins de 100 ms de latence par image.</li>
+<li data-en="Error analysis with a confusion matrix, automatic reports and an exploration dashboard.">Analyse des erreurs par matrice de confusion, rapports automatiques et dashboard d’exploration.</li>
+<li data-en="Rule-based chatbot to query store metrics.">Chatbot à base de règles pour interroger les indicateurs du magasin.</li>
+</ul>
+<p class="lim" data-en="<b>Limitations:</b> FER2013 is noisy and imbalanced, some emotions (fear, sadness) remain poorly recognised; business indicators come from a predefined reference table."><b>Limites :</b> FER2013 est un jeu bruité et déséquilibré, certaines émotions (peur, tristesse) restent mal reconnues ; les indicateurs business viennent d’un référentiel prédéfini.</p>
+<div class="chips"><span>TensorFlow / Keras</span><span>OpenCV</span><span>Pandas</span><span>Streamlit</span><span>Flask</span></div>
+</article>
+
+<article class="proj" data-t="data">
+<h3 data-en="Real-time energy monitoring and anomaly detection">Monitoring énergétique et détection d’anomalies en temps réel</h3>
+<p class="ctx" data-en="End-to-end streaming prototype, on Linux">Prototype de streaming de bout en bout, sous Linux</p>
+<figure class="demo">
+<video controls preload="metadata" playsinline poster="assets/img/energy-monitoring-poster.jpg" src="assets/video/energy-monitoring-demo.mp4">Votre navigateur ne peut pas lire cette vidéo.</video>
+<figcaption data-en="Demo of the pipeline, from live streaming to anomaly detection (no audio). Jump to:">Démonstration du pipeline, du flux en direct à la détection d’anomalies (vidéo sans son). Aller à :</figcaption>
+<div class="chap" role="group" aria-label="Chapitres de la vidéo">
+<button type="button" data-t="0" data-en="Pipeline start-up">Démarrage du pipeline</button>
+<button type="button" data-t="22" data-en="Streams to Kafka and MySQL">Flux vers Kafka et MySQL</button>
+<button type="button" data-t="46" data-en="Live dashboard">Dashboard en direct</button>
+<button type="button" data-t="56" data-en="Power over time">Puissance dans le temps</button>
+<button type="button" data-t="66" data-en="Detected anomalies">Anomalies détectées</button>
+<button type="button" data-t="78" data-en="MySQL results">Résultats dans MySQL</button>
+</div>
+</figure>
+<ol class="flow"><li data-en="Smart-meter simulator">Simulateur de compteur</li><li>Spark Structured Streaming</li><li data-en="Threshold detection">Détection par seuil</li><li>Kafka · Parquet · MySQL</li><li>Dashboard Streamlit</li></ol>
+<ul>
+<li data-en="Simulator of smart-meter readings (schema of the UCI household power consumption dataset) writing a file every 3 seconds.">Simulateur de relevés de compteur (schéma du jeu UCI de consommation électrique des ménages) qui dépose un fichier toutes les 3 secondes.</li>
+<li data-en="Cleaning and sliding 15-second windows every 5 seconds with a 20-second watermark: sum, average and maximum power, sub-metering sums.">Nettoyage et fenêtres glissantes de 15 secondes toutes les 5 secondes, avec watermark de 20 secondes : somme, moyenne et maximum de puissance, sous-compteurs.</li>
+<li data-en="Real-time threshold-based anomaly labelling (NORMAL or HIGH_CONSUMPTION); Random Forest models (MLlib) trained offline on the Parquet history.">Détection d’anomalies en temps réel par seuil (NORMAL ou HIGH_CONSUMPTION) ; modèles Random Forest (MLlib) entraînés hors ligne sur l’historique Parquet.</li>
+<li data-en="Several sinks with their own checkpoints: Kafka (metrics and alerts), Parquet and MySQL.">Plusieurs sorties avec points de reprise indépendants : Kafka (métriques et alertes), Parquet et MySQL.</li>
+<li data-en="Streamlit dashboard fed by Kafka: key indicators, time series, sub-metering breakdown and detected anomalies.">Dashboard Streamlit alimenté par Kafka : indicateurs, séries temporelles, répartition par sous-compteur et anomalies détectées.</li>
+</ul>
+<p class="lim" data-en="<b>Limitations:</b> Kafka is the output bus, not the ingestion layer (inputs are files); live detection is threshold-based and the MLlib models are not yet applied to the stream; the classifier label derives from an input feature, so its accuracy is optimistic."><b>Limites :</b> Kafka sert de bus de sortie, pas d’ingestion (les entrées sont des fichiers) ; la détection en direct repose sur un seuil et les modèles MLlib ne sont pas encore appliqués au flux ; le label du classifieur découle d’une variable d’entrée, son accuracy est donc optimiste.</p>
+<div class="chips"><span>Spark</span><span>Scala</span><span>Kafka</span><span>MLlib</span><span>Parquet</span><span>MySQL</span><span>Streamlit</span><span>Linux</span></div>
+</article>
+
+<article class="proj" data-t="nlp">
+<h3 data-en="Traffic event detection in tweets">Détection d’événements de trafic dans les tweets</h3>
+<p class="ctx" data-en="Year-end project, ENET’Com (April 2025)">Projet de fin d’année, ENET’Com (avril 2025)</p>
+<ol class="flow"><li data-en="122,715 tweets">122 715 tweets</li><li>Tokenizer Hugging Face</li><li data-en="BERT fine-tuning">Fine-tuning de BERT</li><li data-en="F1 evaluation">Évaluation F1</li></ol>
+<ul>
+<li data-en="BERT fine-tuning with Hugging Face Transformers: hyperparameter search and data augmentation, <strong>98.03 %</strong> test accuracy.">Fine-tuning de BERT avec Hugging Face Transformers : recherche d’hyperparamètres et data augmentation, <strong>98,03 %</strong> d’accuracy en test.</li>
+<li data-en="Compared with DistilBERT (97.08 %), RoBERTa (97.66 %), LSTM and GRU.">Comparaison avec DistilBERT (97,08 %), RoBERTa (97,66 %), LSTM et GRU.</li>
+<li data-en="Training on GPU with Google Colab.">Entraînement sur GPU avec Google Colab.</li>
+</ul>
+<div class="chips"><span>Hugging Face</span><span>BERT</span><span>TensorFlow</span><span>Google Colab</span></div>
+</article>
+
+<article class="proj" data-t="data">
+<h3 data-en="Data pipelines">Pipelines de données</h3>
+<p class="ctx" data-en="Academic projects in streaming and data warehousing">Projets académiques en streaming et entrepôt de données</p>
+<ol class="flow"><li>Kafka</li><li>Spark Structured Streaming</li><li>Delta Lake (Bronze, Silver)</li><li>Grafana</li></ol>
+<ul>
+<li data-en="Simulated sales pipeline every 2 seconds, with ACID writes into Delta Lake.">Pipeline de ventes simulées toutes les 2 secondes, avec écritures ACID dans Delta Lake.</li>
+<li data-en="Energy monitoring: windowed aggregation, ML-based anomaly detection, MySQL storage, Streamlit dashboard (on Linux).">Monitoring énergétique : agrégation par fenêtres, détection d’anomalies par ML, stockage MySQL, dashboard Streamlit (sous Linux).</li>
+<li data-en="Medical warehouse: <strong>4,000+ XML files</strong> cleaned with NLP, star schema, automated ETL on PostgreSQL.">Entrepôt médical : <strong>4 000+ fichiers XML</strong> nettoyés avec NLP, schéma en étoile, ETL automatisé sur PostgreSQL.</li>
+</ul>
+<div class="chips"><span>Kafka</span><span>Spark</span><span>Delta Lake</span><span>PostgreSQL</span><span>Linux</span></div>
+</article>
+</section>
+
+<section id="competences">
+<h2 data-en="Skills">Compétences</h2>
+<dl class="skills">
+<dt data-en="Python and ML">Python et ML</dt><dd data-en="Python, PyTorch, scikit-learn, TensorFlow / Keras, OpenCV, Pandas, CNN, Transformers, anomaly detection">Python, PyTorch, scikit-learn, TensorFlow / Keras, OpenCV, Pandas, CNN, Transformers, détection d’anomalies</dd>
+<dt data-en="Generative AI and LLMs">IA générative et LLM</dt><dd data-en="RAG, open-source LLMs (Mistral, Ollama), Hugging Face Transformers, fine-tuning, prompt engineering, ChromaDB, Sentence-Transformers">RAG, LLM open source (Mistral, Ollama), Hugging Face Transformers, fine-tuning, prompt engineering, ChromaDB, Sentence-Transformers</dd>
+<dt data-en="MLOps and deployment">MLOps et déploiement</dt><dd>Linux, Git, Docker, Docker Compose, MLflow, DagsHub, Jenkins, Kubernetes, FastAPI, Flask</dd>
+<dt>Data</dt><dd>SQL, PostgreSQL, MySQL, MongoDB, Kafka, Spark, Hadoop, Delta Lake, Airflow</dd>
+<dt data-en="Other">Autres</dt><dd>Scala, Java, Bash, Power BI, Streamlit, Grafana, Matplotlib</dd>
+</dl>
+</section>
+
+<section id="parcours">
+<h2 data-en="Background">Parcours</h2>
+<ul class="time">
+<li data-en="<b>Final year project intern, ScaleX Innovation (Sfax)</b><span>February – July 2026</span>"><b>Stagiaire PFE, ScaleX Innovation (Sfax)</b><span>Février – juillet 2026</span></li>
+<li data-en="<b>Data and AI intern, VisShop AI</b><span>June – August 2025</span>"><b>Stagiaire Data et IA, VisShop AI</b><span>Juin – août 2025</span></li>
+<li data-en="<b>Data Science intern, DataCamp</b><span>August 2024</span>"><b>Stagiaire Data Science, DataCamp</b><span>Août 2024</span></li>
+<li data-en="<b>Engineering degree in data and decision-support systems, ENET’Com (Sfax)</b><span>2023 – 2026</span>"><b>Cycle ingénieur en données et systèmes décisionnels, ENET’Com (Sfax)</b><span>2023 – 2026</span></li>
+<li data-en="<b>Preparatory cycle, IPEIM (Monastir)</b><span>2021 – 2023</span>"><b>Cycle préparatoire, IPEIM (Monastir)</b><span>2021 – 2023</span></li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="sub" data-en="Looking for a first position as a Data and AI engineer. Based in Tunisia, open to remote or on-site work. Languages: Arabic (native), French (fluent), English (professional).">À la recherche d’un premier poste d’ingénieure Data et IA. Basée en Tunisie, ouverte au télétravail comme au présentiel. Langues : arabe (natif), français (courant), anglais (professionnel).</p>
+<div class="links">
+<a class="btn main" href="mailto:narjessneili@gmail.com">narjessneili@gmail.com</a>
+<a class="btn" href="https://linkedin.com/in/narjess-naili-3ba214337">LinkedIn</a>
+<a class="btn" href="https://github.com/NAILINARJESS">GitHub</a>
+<a class="btn" href="assets/docs/CV_Narjess_Naili_FR.pdf" download>CV (FR)</a>
+<a class="btn" href="assets/docs/CV_Narjess_Naili_EN.pdf" download>CV (EN)</a>
+</div>
+</section>
+</main>
+<footer><div class="wrap" data-en="Narjess Naili, data and decision-support systems engineer (ENET’Com, class of 2026).">Narjess Naili, ingénieure en données et systèmes décisionnels (ENET’Com, promotion 2026).</div></footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
